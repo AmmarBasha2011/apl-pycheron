@@ -1,0 +1,20 @@
+{
+  "name": "pycheron",
+  "package": "pycheron",
+  "version": "1.0.0",
+  "title": "مكتبة pycheron — مكتبة pycheron للغة APL للغة APL",
+  "description": "مكتبة pycheron للغة APL. كلمات عربية للغة APL تلف حزمة pycheron.",
+  "entry": "pycheron_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pycheron"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pycheron"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pycheron"
+}
