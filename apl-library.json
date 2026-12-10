@@ -3,7 +3,7 @@
  "package": "pycheron",
  "version": "1.0.0",
  "title": "مكتبة pycheron للغة APL",
- "description": "مكتبة pycheron للغة APL. كلمات عربية للغة APL تلف حزمة pycheron.",
+ "description": "إطار تعلّم آلي متكامل بأسماء عربية: التدريب التلقائي والتنظيف والرسم.",
  "entry": "pycheron_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
